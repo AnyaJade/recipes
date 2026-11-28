@@ -50,7 +50,7 @@ pinch cayenne \
 1tsp BP \
 85g butter \
 3tbsp (45g) caster sugar \
-optional 85g fruit \
+optional 85g fruit (better soaked) \
 175ml milk \
 1tsp vanilla \
 squeeze lemon juice
@@ -126,6 +126,7 @@ pinch salt \
 1/2tsp BP \
 1/2tbsp sugar \
 1/2tbsp vanilla \
+0.5tsp [apple cider vinegar](#sec-other) \
 200ml milk \
 oil for cooking
 
@@ -139,9 +140,10 @@ oil for cooking
 
 ::::
 
-*Notes*
+*Method*
 
-- Try a little apple cider vinegar?
+1. Make buttermilk.
+1. Add to dry.
 
 ## Scones `r family` `r freezes` `r vegan`
 

@@ -24,7 +24,7 @@ source("icons.R")
 
 200° \
 15mins \
-24 fairy-cake size
+20+ muffin size with 88mm cutter
 
 :::
 
@@ -33,6 +33,7 @@ source("icons.R")
 *Notes*
 
 - [Mincemeat](#sec-mincemeat).
+- Yellow star cutter may be a wee bit small?
 
 ![](pictures/mince-pies-01.jpg)
 

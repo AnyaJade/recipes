@@ -33,6 +33,50 @@ fresh coriander
 
 ![](pictures/bean-burgers-01.jpg)
   
+## Black bean mushroom tinga tacos `r freezes` `r vegan`
+
+:::: {.columns}
+
+::: {.column width="80%"}
+
+200g (7oz) oyster mushrooms, torn into strips \
+1tbsp olive oil \
+1tsp smoked paprika \
+0.5tsp cumin \
+0.5tsp coriander \
+400g tin black beans \
+2 large tomatoes \
+0.5 onion \
+3 garlic cloves \
+1tbsp chipotle paste \
+1tsp oregano \
+150ml (5floz) veg stock
+0.25tsp salt \
+black pepper
+
+:::
+
+::: {.column width="20%"}
+
+200° for 20-25m \
+160° for 30m \ 
+Serves 2
+
+:::
+
+::::
+
+*Method*
+
+1. Toss mushrooms, oil, paprika, cumin, coriander, salt and pepper to coat. Roast until tender, golden and crisp at edges.
+1. Meanwhile, blend tomatoes, onion, garlic, chipotle paste, oregano, stock, salt and pepper until smooth.
+1. Reduce oven temp. Add black beans to mushrooms and stir in sauce.
+1. Cover with foil and bake.
+
+*Notes*
+
+- Serve with 6-8 tacos, guacamole, shredded lettuce, lime and fresh coriander.
+
 ## Falafel `r freezes` `r vegan`
 
 :::: {.columns}
@@ -212,7 +256,7 @@ puff pastry
 1. Add lentils, tomato paste, marmite and combine.
 1. Sprinkle over flour and cook few minutes.
 1. Add milk, combine, cook few minutes until dark, glossy and thick - like gravy.
-1. See [pies for dinner](#sec-dinner-pies) or make into 12 sausage rolls using 1 large sheet puff pastry.
+1. See [pies for dinner](#sec-dinner-pies) or make into pasties using 2 large sheets puff pastry.
 
 ## Pupusa
 

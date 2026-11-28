@@ -84,7 +84,7 @@ Cinnamon filling: \
 1. Spread apple puree. Scatter cinnamon filling.
 1. Starting with long side nearest to you, roll.
 1. Trim ends, cut into 9 slices, place into tin.
-1. Prove 45 mins until well risen and springy to touch,
+1. Prove 45 mins until well risen and springy to touch.
 1. Bake.
 
 *Notes*
@@ -95,6 +95,55 @@ Cinnamon filling: \
 - Buns may be too big.
 
 ![](pictures/cinnamon-buns-01.jpg)
+
+## Ciabatta `r freezes` `r vegan`
+
+:::: {.columns}
+
+::: {.column width="80%"}
+
+Biga: \
+150g bread flour \
+100ml water \
+pinch yeast
+
+Dough: \
+350g bread flour \
+300ml water \
+1tsp yeast \
+10g salt \
+
+:::
+
+::: {.column width="20%"}
+
+230° \
+25-30mins for 2 loaves \
+20mins for 8 rolls
+
+:::
+
+::::
+
+*Method*
+
+1. Make the biga the night before: Mix in small bowl to shaggy, stiff dough. Cover loosely and ferment room temperature 12-16hours until tripled in size and bubbly.
+1. Combine warm water and fermented biga. Break up big bits with fingers until partially dissolves.
+1. Add flour, yeast and salt and mix until no dry flour remains. Dough will be very wet and sticky. \
+1. Cover and rest 30mins.
+1. With wet hands, grab one edge of dough, stretch it up high, and fold it over to center. 
+1. Rotate bowl and repeat all four sides.
+1. Repeat 4.-6. another 3 times (so 2 hours total rest).
+1. Let dough rest undisturbed 1.5-2hours.
+1. Gently turn dough out on heavily floured surface, taking care not to deflate bubbles. Dust with flour. Cut with bench scraper and shape. Dust cut edges with flour.
+1. Prove on parchment lined baking sheet (or baker's couche dusted with flour/semolina). Cover. Rise 45mins until puffy.
+1. Bake with steam till crust is deep golden brown and sounds hollow when tapped.
+1. Cool completely on wire rack.
+
+*Notes*
+
+- Recipe uses instant yeast, so I bloomed yeast for biga and dough using some of the water.
+- Good for garlic bread: for 4rolls used 6cloves garlic and big spoon butter.
 
 ## Focaccia `r freezes` `r vegan`
 

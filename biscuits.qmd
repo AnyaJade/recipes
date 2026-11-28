@@ -707,6 +707,51 @@ demerara sugar
 
 ![](pictures/shortbread-01.jpg)
 
+## Spekulatius `r family` `r freezes`
+
+:::: {.columns}
+
+::: {.column width="80%"}
+
+500g P flour \
+2tsp BP \
+250g brown sugar \
+1pack vanilla sugar \
+2 pinches ground cloves \
+2 pinches ground cardamom \
+1tsp cinnamon \
+2 eggs \
+200g butter \
+100g ground hazelnuts
+
+
+:::
+
+::: {.column width="20%"}
+
+180° \
+10-15mins \
+? biscuits
+
+:::
+
+::::
+
+*Method*
+
+1. Mix the flour and baking powder, then sift the mixture onto a pastry board.
+1. Make a well in the center. 
+1. Add the brown sugar, spices, and eggs, followed by the cold fat (cut into pieces) and the ground hazelnuts. 
+1. Knead all the ingredients together, starting from the center, until a smooth dough forms; chill for 1 hour. 
+1. Roll the dough out thinly, cut into desired shapes using cookie cutters, and place them on a greased baking sheet. If using wooden molds, press the dough into a well-floured mold, trim away any excess dough, and tap the cookies out of the mold. 
+1. Brush with a thin sugar-water glaze and bake. 
+
+*Notes*
+
+- Vegan option: try some cornflour (with less flour) and milk? Syrup? 
+
+![](pictures/spekulatius-01.jpg)
+
 ## Triple chocolate cookies
 
 :::: {.columns}
